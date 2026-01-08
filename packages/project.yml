@@ -1,0 +1,5 @@
+packages:
+  - name: my-tools
+    functions:
+      - name: ppt-gen
+        runtime: "python:default"

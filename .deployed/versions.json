@@ -1,0 +1,13 @@
+[
+  {
+    "apihost": "https://faas-blr1-8177d592.doserverless.co",
+    "namespace": "fn-35be999b-62b9-4cbe-bdde-ce81b970e921",
+    "packageVersions": {},
+    "actionVersions": {
+      "my-tools/ppt-gen": {
+        "digest": "89e904bbff4652e905239c3b1c9a08199a641ef5cc9df934ee129921b5b3cccd",
+        "version": "0.0.6"
+      }
+    }
+  }
+]
